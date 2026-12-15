@@ -1,5 +1,7 @@
 # Sinj Quiz Core
 
+I’m a medical student in Taiwan and the maintainer of a free practice site for Taiwan’s medical licensing exam. The site recorded 589,244 answer attempts during the 2026 exam season. I built sinj-quiz-core to make the reusable parts of that work available to other educators and developers: scoring answers, resuming unfinished quizzes, and comparing progress. It runs offline with no dependencies and is released under the MIT license. You can run the demo and tests without an account, API key, or access to the original question bank.
+
 五個零相依的 JavaScript 函式，處理選擇題計分、中斷續作與進度比較。可離線執行，適用於自製測驗、練習工具或教學範例。
 
 Five dependency-free JavaScript functions for scoring a choice, resuming an interrupted quiz and comparing progress. They run offline and never access a database, network or browser storage.
